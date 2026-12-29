@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة regexrs_py للغة APL
 
 مكتبة regex_rs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `regex_rs`.
